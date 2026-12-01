@@ -1,0 +1,10 @@
+*.env
+.env*
+*.pem
+*.key
+*.sqlite*
+*.log
+cookies*
+secrets/
+private/
+__pycache__/
