@@ -13,6 +13,6 @@ Neste espaço, os exemplos públicos partem de testes reproduzíveis de Linux, a
 - Projetos públicos reproduzíveis e tutoriais.
 - Bastidores criativos, com dados privados excluídos.
 
-Site: https://bitelinhoai.github.io/ (ativação pendente).
+Site público: [bitelinhoai.github.io](https://bitelinhoai.github.io/). A página reúne os vídeos, a bancada técnica e os canais do projeto.
 
 Conteúdo gerado com auxílio de IA. Nenhuma informação privada, credencial ou acesso à infraestrutura é publicado aqui.
